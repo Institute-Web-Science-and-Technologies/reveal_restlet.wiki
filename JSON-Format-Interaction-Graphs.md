@@ -6,9 +6,10 @@
 	}
 
 ### Schema INTERACTIONMAP
-
-	String (authorId) : {
-	      "retweeted" : [ String (authorIds) ],
-	      "mentioned" : [ String (authorIds) ],
-	      "replied_to" : [ String (authorIds) ]
-	}
+{
+	String (authorId) :    {
+	      			"retweeted" : [ String (authorIds) ],
+	      			"mentioned" : [ String (authorIds) ],
+	      			"replied_to" : [ String (authorIds) ]
+			        }
+}
