@@ -7,6 +7,7 @@
 ### Schema TWEET
 	{
 	    "author_id" : String,
+	    "author_screen_name" : String,
 	    "tweet_id" : String,
 	    "text" : String,
 	    "in_reply_to" : String,
